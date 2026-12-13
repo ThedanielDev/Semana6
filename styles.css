@@ -1,0 +1,148 @@
+/* ===== CONFIGURACIÓN GENERAL ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+  background:
+    radial-gradient(circle at 20% 20%, #5269c9, transparent 40%),
+    radial-gradient(circle at 80% 80%, #a34eae, transparent 40%),
+    linear-gradient(135deg, #10172e, #202c50);
+
+  color: white;
+  overflow: hidden;
+}
+
+/* ===== TÍTULO ===== */
+h1 {
+  margin-bottom: 25px;
+  font-size: 2.2rem;
+  font-weight: 600;
+  letter-spacing: -1px;
+  text-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* ===== TARJETA GLASS ===== */
+form {
+  width: 350px;
+  padding: 35px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(25px);
+  -webkit-backdrop-filter: blur(25px);
+
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 24px;
+
+  box-shadow:
+    0 8px 32px rgba(0, 0, 0, 0.25),
+    inset 0 1px 1px rgba(255, 255, 255, 0.2);
+}
+
+/* ===== ETIQUETAS ===== */
+label {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+/* ===== CAMPOS ===== */
+input {
+  width: 100%;
+  padding: 13px 15px;
+
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 12px;
+
+  color: white;
+  font-size: 0.95rem;
+
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+input::placeholder {
+  color: rgba(255, 255, 255, 0.5);
+}
+
+input:focus {
+  background: rgba(255, 255, 255, 0.18);
+  border-color: rgba(255, 255, 255, 0.7);
+  box-shadow: 0 0 15px rgba(255, 255, 255, 0.12);
+}
+
+/* ===== BOTÓN ===== */
+button {
+  margin-top: 12px;
+  padding: 13px;
+
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  border-radius: 12px;
+
+  background: rgba(255, 255, 255, 0.85);
+  color: #202c50;
+
+  font-size: 1rem;
+  font-weight: 600;
+
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background: white;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+button:active {
+  transform: scale(0.97);
+}
+
+/* ===== MENSAJES ===== */
+#mensaje {
+  width: 350px;
+  margin-top: 20px;
+  padding: 12px;
+
+  text-align: center;
+  font-size: 0.95rem;
+  color: white;
+
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px);
+
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 12px;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 420px) {
+  form {
+    width: calc(100% - 40px);
+    padding: 25px;
+  }
+
+  #mensaje {
+    width: calc(100% - 40px);
+  }
+
+  h1 {
+    font-size: 1.8rem;
+  }
+}
